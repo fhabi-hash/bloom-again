@@ -1,0 +1,8 @@
+node_modules/
+*.db
+*.db-*
+.DS_Store
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins*
+mobile/.idea/
